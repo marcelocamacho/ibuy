@@ -1,18 +1,14 @@
-import { DrawerToggleButton } from "@react-navigation/drawer"
 import { router } from "expo-router"
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function Index() {
 
     function sigUp() {
-        router.replace('/sign-up')
+        router.navigate('/sign-up')
     }
 
     return (
         <View style={styles.container}>
-            <View style={styles.header}>
-                <DrawerToggleButton />
-            </View>
-         
+
             <TouchableOpacity style={styles.button}  onPress={sigUp}>
                 <Text style={styles.label}>Criar conta</Text>
             </TouchableOpacity>
@@ -22,7 +18,7 @@ export default function Index() {
 }
 
 const styles = StyleSheet.create({
-    container: { flex: 1, alignItems: 'center', gap: 20 ,padding: 32},
+    container: { flex: 1, alignItems: 'center', gap: 20 , justifyContent: "center"},
     title: { fontSize: 22, fontWeight: 'bold' },
     label: { fontSize: 22, fontWeight: 'bold', color: '#fff' },
     button: {
@@ -31,11 +27,4 @@ const styles = StyleSheet.create({
         paddingVertical: 10,
         borderRadius: 8
     },
-    header:{
-        flexDirection: "row",
-        width: "100%",
-        justifyContent:"flex-end",
-        marginTop: 28
-
-    }
 })
