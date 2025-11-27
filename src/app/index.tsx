@@ -6,10 +6,18 @@ export default function Index() {
         router.navigate('/sign-up')
     }
 
+    function sigIn() {
+        router.navigate("/(drawer)/config")
+    }
+
     return (
         <View style={styles.container}>
 
-            <TouchableOpacity style={styles.button}  onPress={sigUp}>
+            <TouchableOpacity style={styles.button} onPress={sigIn}>
+                <Text style={styles.label}>Entrar</Text>
+            </TouchableOpacity>
+
+            <TouchableOpacity style={styles.button} onPress={sigUp}>
                 <Text style={styles.label}>Criar conta</Text>
             </TouchableOpacity>
 
@@ -18,7 +26,7 @@ export default function Index() {
 }
 
 const styles = StyleSheet.create({
-    container: { flex: 1, alignItems: 'center', gap: 20 , justifyContent: "center"},
+    container: { flex: 1, alignItems: 'center', gap: 20, justifyContent: "center" },
     title: { fontSize: 22, fontWeight: 'bold' },
     label: { fontSize: 22, fontWeight: 'bold', color: '#fff' },
     button: {
