@@ -1,7 +1,6 @@
-import { Link, router, useLocalSearchParams } from "expo-router"
+import { router, useLocalSearchParams } from "expo-router"
 import { Alert, StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function SingUp(){
-
 
     const { name } = useLocalSearchParams()
 
@@ -13,19 +12,16 @@ export default function SingUp(){
     }
     return (
         <View style={styles.container}>
-            <Text> Olá {name} !</Text>
-            <Text style={styles.title}>Criar conta</Text>
-            <Link href="/" style={styles.back}>Voltar</Link>
 
             <TouchableOpacity onPress={back}>
-                <Text>Voltar</Text>
+                <Text style={styles.title}>Voltar</Text>
             </TouchableOpacity>
         </View>
     )
 }
 
 const styles = StyleSheet.create({
-    container: {flex:1, justifyContent: 'center', alignItems: 'center', gap: 20, backgroundColor:"#CCC"},
+    container: {flex:1, justifyContent: 'center', alignItems: 'center', gap: 20},
     title:{fontSize: 22, fontWeight:'bold'},
     back:{fontSize: 22, fontWeight:'semibold'}
 })

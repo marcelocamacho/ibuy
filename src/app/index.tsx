@@ -1,4 +1,4 @@
-import { Link, router } from "expo-router"
+import { router } from "expo-router"
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function Index() {
 
@@ -8,25 +8,10 @@ export default function Index() {
 
     return (
         <View style={styles.container}>
-            <Link href="/sign-up" style={styles.title}>Entrar</Link>
-
-            <Link href="/sign-up" asChild>
-                <TouchableOpacity style={styles.button}>
-                    <Text style={styles.label}>Criar conta</Text>
-                </TouchableOpacity>
-            </Link>
-
-            <TouchableOpacity  onPress={sigUp}>
-                <Text style={styles.title}>Ainda não tenho uma conta</Text>
+         
+            <TouchableOpacity style={styles.button}  onPress={sigUp}>
+                <Text style={styles.label}>Criar conta</Text>
             </TouchableOpacity>
-
-            <Link href={{pathname: "/sign-up", params:{name: "Marcelo"}}}>Enviar parametro</Link>
-
-            <Link href="/product/7">Enviar path param de forma dinâmica</Link>
-            
-            <Link href={{pathname: "/home", params:{id: 7}}}>Ir para Home</Link>
-
-
 
         </View>
     )
