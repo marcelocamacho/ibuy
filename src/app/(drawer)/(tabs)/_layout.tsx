@@ -5,7 +5,8 @@ export default function TabsLayout() {
     return(
         <Tabs screenOptions={{
             headerShown: false,
-            tabBarLabelPosition: 'beside-icon'
+            tabBarLabelPosition: 'beside-icon',
+            tabBarStyle:{width:"100%", justifyContent: "space-between"}
         }}>
             <Tabs.Screen name='configs' options={{
                 tabBarLabel: "Configurações",
@@ -18,6 +19,9 @@ export default function TabsLayout() {
                 tabBarIcon: ({color, size}) => (
                     <MaterialIcons name='shopping-bag' size={size} color={color} />
                 )
+            }}/>
+             <Tabs.Screen name='product' options={{
+                tabBarButton: () => null,
             }}/>
         </Tabs>
     )
