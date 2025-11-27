@@ -23,6 +23,10 @@ export default function Index() {
             <Link href={{pathname: "/sign-up", params:{name: "Marcelo"}}}>Enviar parametro</Link>
 
             <Link href="/product/7">Enviar path param de forma dinâmica</Link>
+            
+            <Link href={{pathname: "/home", params:{id: 7}}}>Ir para Home</Link>
+
+
 
         </View>
     )
