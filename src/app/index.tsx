@@ -1,6 +1,11 @@
-import { Link } from "expo-router"
+import { Link, router } from "expo-router"
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function Index() {
+
+    function sigUp() {
+        router.navigate('/sign-up')
+    }
+
     return (
         <View style={styles.container}>
             <Link href="/sign-up" style={styles.title}>Entrar</Link>
@@ -10,7 +15,11 @@ export default function Index() {
                     <Text style={styles.label}>Criar conta</Text>
                 </TouchableOpacity>
             </Link>
-            
+
+            <TouchableOpacity  onPress={sigUp}>
+                <Text style={styles.title}>Ainda não tenho uma conta</Text>
+            </TouchableOpacity>
+
         </View>
     )
 }
