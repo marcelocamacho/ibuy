@@ -1,6 +1,9 @@
-import { Link, router } from "expo-router"
+import { Link, router, useLocalSearchParams } from "expo-router"
 import { Alert, StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function SingUp(){
+
+
+    const { name } = useLocalSearchParams()
 
     function back(){
         if(!router.canGoBack()){
@@ -10,6 +13,7 @@ export default function SingUp(){
     }
     return (
         <View style={styles.container}>
+            <Text> Olá {name} !</Text>
             <Text style={styles.title}>Criar conta</Text>
             <Link href="/" style={styles.back}>Voltar</Link>
 
