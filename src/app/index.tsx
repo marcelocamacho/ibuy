@@ -3,7 +3,7 @@ import { StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function Index() {
 
     function sigUp() {
-        router.navigate('/sign-up')
+        router.replace('/sign-up')
     }
 
     return (

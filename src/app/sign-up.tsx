@@ -1,8 +1,11 @@
 import { Link, router } from "expo-router"
-import { StyleSheet, Text, TouchableOpacity, View } from "react-native"
+import { Alert, StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function SingUp(){
 
     function back(){
+        if(!router.canGoBack()){
+            return Alert.alert("Não é possível voltar!")
+        }
         router.back()
     }
     return (
