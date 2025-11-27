@@ -7,7 +7,7 @@ export default function Index() {
     }
 
     function sigIn() {
-        router.navigate("/(drawer)/config")
+        router.navigate("/(drawer)/configs")
     }
 
     return (
