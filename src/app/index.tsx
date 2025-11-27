@@ -20,6 +20,8 @@ export default function Index() {
                 <Text style={styles.title}>Ainda não tenho uma conta</Text>
             </TouchableOpacity>
 
+            <Link href={{pathname: "/sign-up", params:{name: "Marcelo"}}}>Enviar parametro</Link>
+
         </View>
     )
 }
