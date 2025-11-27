@@ -1,10 +1,18 @@
-import { Link } from "expo-router"
-import { StyleSheet, Text, View } from "react-native"
+import { Link, router } from "expo-router"
+import { StyleSheet, Text, TouchableOpacity, View } from "react-native"
 export default function SingUp(){
+
+    function back(){
+        router.back()
+    }
     return (
         <View style={styles.container}>
             <Text style={styles.title}>Criar conta</Text>
             <Link href="/" style={styles.back}>Voltar</Link>
+
+            <TouchableOpacity onPress={back}>
+                <Text>Voltar</Text>
+            </TouchableOpacity>
         </View>
     )
 }
